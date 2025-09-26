@@ -1,0 +1,8 @@
+res://Main.tscn
+res://Player.tscn
+res://Mob.tscn
+res://art/Fruta.tscn
+res://HUD.tscn
+res://Player.gd
+res://Main.gd
+res://HUD.gd
